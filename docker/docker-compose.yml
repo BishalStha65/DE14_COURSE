@@ -6,7 +6,7 @@ services:
     container_name: de14_postgres
     environment:
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: password
+      POSTGRES_PASSWORD: postgres
       POSTGRES_DB: de_demo
     ports:
       - "5432:5432"
